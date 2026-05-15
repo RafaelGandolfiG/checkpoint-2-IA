@@ -1,0 +1,54 @@
+{
+  "classificacao_sentimento": [
+    {
+      "input": "Jogo incrível! Os gráficos são de outro nível e a história me prendeu por horas.",
+      "output": "POSITIVO"
+    },
+    {
+      "input": "Péssimo. O jogo trava toda hora e não consigo jogar direito.",
+      "output": "NEGATIVO"
+    },
+    {
+      "input": "A gameplay é divertida, mas os servidores caem bastante.",
+      "output": "MISTO"
+    }
+  ],
+  "extracao_entidades": [
+    {
+      "input": "Ana Lima reportou crash no mapa Floresta Sombria ao usar Trovão em 05/05/2025.",
+      "output": {
+        "jogador": "Ana Lima",
+        "mapa": "Floresta Sombria",
+        "habilidade": "Trovão",
+        "tipo_bug": "crash",
+        "data": "05/05/2025"
+      }
+    },
+    {
+      "input": "Carlos Mendes encontrou exploit de duplicação no mapa Caverna do Dragão usando Teletransporte em 10/04/2025.",
+      "output": {
+        "jogador": "Carlos Mendes",
+        "mapa": "Caverna do Dragão",
+        "habilidade": "Teletransporte",
+        "tipo_bug": "exploit de duplicação",
+        "data": "10/04/2025"
+      }
+    }
+  ],
+  "sumarizacao": [
+    {
+      "input": "Patch corrigiu crash, melhorou loading e adicionou sistema anti-cheat.",
+      "output": "Atualização corrigiu falhas críticas, melhorou desempenho e reforçou segurança com anti-cheat."
+    }
+  ],
+  "code_review": [
+    {
+      "input": "def buscar_ranking(player_id): query = f\"SELECT * FROM rankings WHERE player_id = {player_id}\"",
+      "output": [
+        "SQL Injection",
+        "Uso inseguro de f-string",
+        "Falta validação de entrada"
+      ]
+    }
+  ]
+}

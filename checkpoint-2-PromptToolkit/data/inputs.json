@@ -1,0 +1,103 @@
+{
+  "classificacao_sentimento": [
+    {
+      "input": "Jogo incrível! Os gráficos são de outro nível e a história me prendeu por horas. Melhor lançamento do ano.",
+      "esperado": "POSITIVO"
+    },
+    {
+      "input": "Péssimo. O jogo trava a cada 10 minutos, perco meu progresso e o suporte não responde há 3 dias.",
+      "esperado": "NEGATIVO"
+    },
+    {
+      "input": "A gameplay é divertida, mas os servidores online são horríveis. Fico desconectando o tempo todo.",
+      "esperado": "MISTO"
+    },
+    {
+      "input": "Simplesmente viciante! As atualizações constantes mantêm o jogo sempre fresco. Recomendo demais.",
+      "esperado": "POSITIVO"
+    },
+    {
+      "input": "Jogabilidade boa, mas cheio de microtransações abusivas. Parece que precisamos pagar para ganhar.",
+      "esperado": "MISTO"
+    },
+    {
+      "input": "Horrível. Comprei, baixei 80GB e não abriu nem uma vez. Pedi reembolso imediatamente.",
+      "esperado": "NEGATIVO"
+    },
+    {
+      "input": "Um dos melhores RPGs que já joguei. Mundo aberto enorme, missões variadas e trilha sonora épica.",
+      "esperado": "POSITIVO"
+    }
+  ],
+  "extracao_entidades": [
+    {
+      "input": "A jogadora Ana Lima reportou crash no mapa Floresta Sombria ao usar a habilidade Trovão às 14h32 do dia 05/05/2025.",
+      "esperado": {
+        "jogador": "Ana Lima",
+        "mapa": "Floresta Sombria",
+        "habilidade": "Trovão",
+        "tipo_bug": "crash",
+        "data": "05/05/2025"
+      }
+    },
+    {
+      "input": "Carlos Mendes encontrou exploit de duplicação de itens no mapa Caverna do Dragão usando a habilidade Teletransporte em 10/04/2025.",
+      "esperado": {
+        "jogador": "Carlos Mendes",
+        "mapa": "Caverna do Dragão",
+        "habilidade": "Teletransporte",
+        "tipo_bug": "exploit de duplicação de itens",
+        "data": "10/04/2025"
+      }
+    },
+    {
+      "input": "Fernanda Costa registrou bug de textura invisível no mapa Cidade Cyberpunk ao ativar a habilidade Escudo de Plasma no dia 22/03/2025.",
+      "esperado": {
+        "jogador": "Fernanda Costa",
+        "mapa": "Cidade Cyberpunk",
+        "habilidade": "Escudo de Plasma",
+        "tipo_bug": "textura invisível",
+        "data": "22/03/2025"
+      }
+    },
+    {
+      "input": "Rafael Torres reportou loop infinito de loading no mapa Estação Espacial ao usar a habilidade Propulsão em 01/05/2025.",
+      "esperado": {
+        "jogador": "Rafael Torres",
+        "mapa": "Estação Espacial",
+        "habilidade": "Propulsão",
+        "tipo_bug": "loop infinito de loading",
+        "data": "01/05/2025"
+      }
+    },
+    {
+      "input": "Juliana Pires encontrou desconexão forçada do servidor no mapa Arena PvP ao usar a habilidade Rajada de Gelo em 28/04/2025.",
+      "esperado": {
+        "jogador": "Juliana Pires",
+        "mapa": "Arena PvP",
+        "habilidade": "Rajada de Gelo",
+        "tipo_bug": "desconexão forçada do servidor",
+        "data": "28/04/2025"
+      }
+    }
+  ],
+  "sumarizacao": [
+    {
+      "publico_alvo": "diretor de produto",
+      "input": "Patch v2.4.1 — 08/05/2025\n- Corrigido crash crítico no mapa Floresta Sombria que ocorria ao usar a habilidade Trovão em conjunto com o item Amuleto das Sombras.\n- Reduzido o tempo de respawn de inimigos élites de 120s para 90s após feedback da comunidade indicando gameplay muito lenta.\n- Implementado novo sistema anti-cheat detectando scripts de auto-aim com precisão de 94%, resultando em 1.200 banimentos na primeira semana.\n- Otimizado carregamento de texturas no mapa Cidade Cyberpunk, reduzindo tempo de loading em 40% em hardware de médio porte.\n- Adicionados 3 novos itens lendários: Lâmina do Caos, Orbe Eterno e Armadura de Titânio, disponíveis via drop em chefes do ato 3.\n- Corrigido exploit de duplicação de itens no mapa Caverna do Dragão usando a habilidade Teletransporte.\n- Balanceamento: dano da classe Mago reduzido em 15% no modo PvP após dados mostrarem dominância de 78% nas partidas ranqueadas.",
+      "esperado_conter": ["crash", "anti-cheat", "loading", "PvP"]
+    }
+  ],
+  "code_review": [
+    {
+      "descricao": "Sistema de ranking de jogadores",
+      "codigo": "def buscar_ranking(player_id):\n    query = f\"SELECT * FROM rankings WHERE player_id = {player_id}\"\n    resultado = db.execute(query)\n    if resultado == None:\n        return \"Jogador não encontrado\"\n    score = resultado[\"score\"]\n    rank  = resultado[\"rank\"]\n    return f\"Jogador {player_id}: Score={score}, Rank={rank}\"",
+      "bugs_esperados": [
+        "SQL Injection via f-string",
+        "Comparação com None usando == ao invés de is",
+        "Sem type hints",
+        "Ausência de tratamento de exceção"
+      ]
+    }
+  ]
+}

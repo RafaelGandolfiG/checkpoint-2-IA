@@ -1,0 +1,21 @@
+{
+  "classificacao_sentimento": {
+    "template": "[Contexto]: {contexto}\n\n[Instrucao]: {instrucao}\n\n---\n[Input]:\n{input}\n---\n\n[Formato de resposta]: {formato_output}",
+    "descricao": "Template para classificacao de reviews e sentimentos em jogos"
+  },
+
+  "extracao_entidades": {
+    "template": "[Contexto]: {contexto}\n\n[Instrucao]: {instrucao}\n\n---\n[Bug Report]:\n{input}\n---\n\n[Formato de resposta]: {formato_output}",
+    "descricao": "Template para extracao estruturada de entidades em bug reports"
+  },
+
+  "sumarizacao_patch_notes": {
+    "template": "[Contexto]: {contexto}\n\n[Instrucao]: {instrucao}\n\n---\n[Patch Notes]:\n{input}\n---\n\n[Formato de resposta]: {formato_output}",
+    "descricao": "Template para resumir patch notes de atualizacoes de jogos"
+  },
+
+  "code_review": {
+    "template": "[Contexto]: {contexto}\n\n[Instrucao]: {instrucao}\n\n---\n[Codigo]:\n{input}\n---\n\n[Formato de resposta]: {formato_output}",
+    "descricao": "Template para revisao de codigo e identificacao de bugs"
+  }
+}

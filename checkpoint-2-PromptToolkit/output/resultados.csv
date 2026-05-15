@@ -1,0 +1,49 @@
+﻿tarefa,tecnica,input_resumo,resposta_resumo,acuracia,tokens_prompt,tokens_resposta,tempo_ms
+classificacao_sentimento,Zero-Shot,Jogo incrível! Os gráficos são de outro nível e a histó,POSITIVO,1.0,105,3,2528
+classificacao_sentimento,Zero-Shot,"Péssimo. O jogo trava a cada 10 minutos, perco meu prog",NEGATIVO,1.0,106,4,2403
+classificacao_sentimento,Zero-Shot,"A gameplay é divertida, mas os servidores online são ho",NEGATIVO,0.0,99,4,2405
+classificacao_sentimento,Zero-Shot,Simplesmente viciante! As atualizações constantes mantê,POSITIVO,1.0,103,3,2384
+classificacao_sentimento,Zero-Shot,"Jogabilidade boa, mas cheio de microtransações abusivas",NEGATIVO,0.0,101,4,2412
+classificacao_sentimento,Few-Shot,Jogo incrível! Os gráficos são de outro nível e a histó,POSITIVO,1.0,165,3,2416
+classificacao_sentimento,Few-Shot,"Péssimo. O jogo trava a cada 10 minutos, perco meu prog",NEGATIVO,1.0,166,4,2428
+classificacao_sentimento,Few-Shot,"A gameplay é divertida, mas os servidores online são ho",NEUTRO,0.0,159,4,2511
+classificacao_sentimento,Few-Shot,Simplesmente viciante! As atualizações constantes mantê,POSITIVO,1.0,163,3,2440
+classificacao_sentimento,Few-Shot,"Jogabilidade boa, mas cheio de microtransações abusivas",NEUTRO,0.0,161,4,2423
+classificacao_sentimento,Chain-of-Thought,Jogo incrível! Os gráficos são de outro nível e a histó,POSITIVO,1.0,145,3,2384
+classificacao_sentimento,Chain-of-Thought,"Péssimo. O jogo trava a cada 10 minutos, perco meu prog",NEGATIVO,1.0,146,4,2416
+classificacao_sentimento,Chain-of-Thought,"A gameplay é divertida, mas os servidores online são ho",NEUTRO,0.0,139,4,2407
+classificacao_sentimento,Chain-of-Thought,Simplesmente viciante! As atualizações constantes mantê,POSITIVO,1.0,143,3,2467
+classificacao_sentimento,Chain-of-Thought,"Jogabilidade boa, mas cheio de microtransações abusivas",NEGATIVO,0.0,141,4,2502
+classificacao_sentimento,Role Prompting,Jogo incrível! Os gráficos são de outro nível e a histó,POSITIVO,1.0,176,3,2469
+classificacao_sentimento,Role Prompting,"Péssimo. O jogo trava a cada 10 minutos, perco meu prog",NEGATIVO,1.0,177,4,2480
+classificacao_sentimento,Role Prompting,"A gameplay é divertida, mas os servidores online são ho",NEGATIVO,0.0,170,4,2431
+classificacao_sentimento,Role Prompting,Simplesmente viciante! As atualizações constantes mantê,POSITIVO,1.0,174,3,2398
+classificacao_sentimento,Role Prompting,"Jogabilidade boa, mas cheio de microtransações abusivas",NEGATIVO,0.0,172,4,2410
+extracao_entidades,Zero-Shot,A jogadora Ana Lima reportou crash no mapa Floresta Som,"{""jogador"": ""Ana Lima"", ""mapa"": ""Floresta Sombria"", ""habilidade"": ""Trovão"", ""tip",1.0,125,51,3593
+extracao_entidades,Zero-Shot,Carlos Mendes encontrou exploit de duplicação de itens ,"{""jogador"":""Carlos Mendes"",""mapa"":""Caverna do Dragão"",""habilidade"":""Teletranspor",1.0,121,48,3494
+extracao_entidades,Zero-Shot,Fernanda Costa registrou bug de textura invisível no ma,"{""jogador"":""Fernanda Costa"",""mapa"":""Cidade Cyberpunk"",""habilidade"":""Escudo de Pl",1.0,124,45,3486
+extracao_entidades,Zero-Shot,Rafael Torres reportou loop infinito de loading no mapa,"{""jogador"":""Rafael Torres"",""mapa"":""Estação Espacial"",""habilidade"":""Propulsão"",""t",1.0,120,45,3421
+extracao_entidades,Zero-Shot,Juliana Pires encontrou desconexão forçada do servidor ,"{""jogador"": ""Juliana Pires"", ""mapa"": ""Arena PvP"", ""habilidade"": ""Rajada de Gelo""",1.0,123,59,3761
+extracao_entidades,Few-Shot,A jogadora Ana Lima reportou crash no mapa Floresta Som,"{""jogador"": ""Ana Lima"", ""mapa"": ""Floresta Sombria"", ""habilidade"": ""Trovão"", ""tip",1.0,202,51,3644
+extracao_entidades,Few-Shot,Carlos Mendes encontrou exploit de duplicação de itens ,"{""jogador"":""Carlos Mendes"",""mapa"":""Caverna do Dragão"",""habilidade"":""Teletranspor",1.0,198,48,3450
+extracao_entidades,Few-Shot,Fernanda Costa registrou bug de textura invisível no ma,"{""jogador"":""Fernanda Costa"",""mapa"":""Cidade Cyberpunk"",""habilidade"":""Escudo de Pl",1.0,201,45,3574
+extracao_entidades,Few-Shot,Rafael Torres reportou loop infinito de loading no mapa,"{""jogador"":""Rafael Torres"",""mapa"":""Estação Espacial"",""habilidade"":""Propulsão"",""t",1.0,197,45,3579
+extracao_entidades,Few-Shot,Juliana Pires encontrou desconexão forçada do servidor ,"{""jogador"":""Juliana Pires"",""mapa"":""Arena PvP"",""habilidade"":""Rajada de Gelo"",""tip",1.0,200,50,3597
+extracao_entidades,Chain-of-Thought,A jogadora Ana Lima reportou crash no mapa Floresta Som,"{""jogador"":""Ana Lima"",""mapa"":""Floresta Sombria"",""habilidade"":""Trovão"",""tipo_bug""",1.0,181,200,7280
+extracao_entidades,Chain-of-Thought,Carlos Mendes encontrou exploit de duplicação de itens ,"{   ""jogador"": ""Carlos Mendes"",   ""mapa"": ""Caverna do Dragão"",   ""habilidade"": """,1.0,177,73,4232
+extracao_entidades,Chain-of-Thought,Fernanda Costa registrou bug de textura invisível no ma,"{""jogador"":""Fernanda Costa"",""mapa"":""Cidade Cyberpunk"",""habilidade"":""Escudo de Pl",1.0,180,45,3539
+extracao_entidades,Chain-of-Thought,Rafael Torres reportou loop infinito de loading no mapa,"{   ""jogador"": ""Rafael Torres"",   ""mapa"": ""Estação Espacial"",   ""habilidade"": ""P",1.0,176,72,4213
+extracao_entidades,Chain-of-Thought,Juliana Pires encontrou desconexão forçada do servidor ,"**Passo 1: Identificar o nome do jogador** O nome do jogador é ""Juliana Pires"". ",1.0,179,200,7381
+extracao_entidades,Role Prompting,A jogadora Ana Lima reportou crash no mapa Floresta Som,"{""jogador"": ""Ana Lima"", ""mapa"": ""Floresta Sombria"", ""habilidade"": ""Trovão"", ""tip",1.0,193,51,3724
+extracao_entidades,Role Prompting,Carlos Mendes encontrou exploit de duplicação de itens ,"{""jogador"": ""Carlos Mendes"", ""mapa"": ""Caverna do Dragão"", ""habilidade"": ""Teletra",1.0,189,57,3712
+extracao_entidades,Role Prompting,Fernanda Costa registrou bug de textura invisível no ma,"{""jogador"": ""Fernanda Costa"", ""mapa"": ""Cidade Cyberpunk"", ""habilidade"": ""Escudo ",1.0,192,54,3722
+extracao_entidades,Role Prompting,Rafael Torres reportou loop infinito de loading no mapa,"{""jogador"": ""Rafael Torres"", ""mapa"": ""Estação Espacial"", ""habilidade"": ""Propulsã",1.0,188,54,3629
+extracao_entidades,Role Prompting,Juliana Pires encontrou desconexão forçada do servidor ,"{""jogador"": ""Juliana Pires"", ""mapa"": ""Arena PvP"", ""habilidade"": ""Rajada de Gelo""",1.0,191,59,3821
+sumarizacao_patch_notes,Zero-Shot,Patch v2.4.1 — 08/05/2025 - Corrigido crash crítico no ,**Resumo Patch v2.4.1**  * **Correções:**  + Crash crítico no mapa Floresta Somb,0.75,333,160,6540
+sumarizacao_patch_notes,Few-Shot,Patch v2.4.1 — 08/05/2025 - Corrigido crash crítico no ,Aqui está o resumo das patch notes para um diretor de produto:  * **Correções**:,0.75,376,137,5686
+sumarizacao_patch_notes,Chain-of-Thought,Patch v2.4.1 — 08/05/2025 - Corrigido crash crítico no ,**Resumo Executivo: Patch v2.4.1**  * **Correções de Bugs:**  + Corrigido crash ,0.75,386,172,6650
+sumarizacao_patch_notes,Role Prompting,Patch v2.4.1 — 08/05/2025 - Corrigido crash crítico no ,**Resumo Patch v2.4.1**  * **Correções:**  + Crash crítico no mapa Floresta Somb,1.0,387,199,7584
+code_review,Zero-Shot,"def buscar_ranking(player_id):     query = f""SELECT * F",Aqui estão os problemas encontrados no código:  **Problemas:**  1. **Injeção SQL,0.75,148,200,7343
+code_review,Few-Shot,"def buscar_ranking(player_id):     query = f""SELECT * F",**Problemas Encontrados**  1. **Injeção SQL**: O código utiliza uma f-string par,0.75,180,200,7309
+code_review,Chain-of-Thought,"def buscar_ranking(player_id):     query = f""SELECT * F","{player_id}""     resultado = db.execute(query)     if resultado == None:        ",0.25,184,200,7231
+code_review,Role Prompting,"def buscar_ranking(player_id):     query = f""SELECT * F",Aqui estão os problemas encontrados no código:  **Problemas:**  1. **Injeção SQL,0.75,216,200,7325
